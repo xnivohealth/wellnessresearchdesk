@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wellnessresearchdesk.onrender.com/sitemap.xml
